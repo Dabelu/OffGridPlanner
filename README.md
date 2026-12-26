@@ -11,6 +11,15 @@ Android · iOS · Windows · Linux. Español, English.
 > **Los planos son un borrador.** Un instalador autorizado tiene que revisarlos, firmar y tramitar la instalación.
 > **The drawings are drafts.** A licensed installer must review, sign and register the installation.
 
+## Descargar / Download
+
+En [Releases](https://github.com/Dabelu/OffGridPlanner/releases/latest):
+
+- **Windows:** `OffGridPlanner-Windows.zip`. Descomprime y abre el `.exe`, no se instala. No está firmado: si SmartScreen avisa, «Más información» y «Ejecutar de todas formas».
+- **Linux:** el `.AppImage`. Dale permiso de ejecución y ábrelo.
+
+Windows: unzip and run the `.exe`, no install. It is unsigned, so SmartScreen may warn: "More info", "Run anyway". Linux: make the `.AppImage` executable and run it.
+
 ## Planos / Drawings
 
 Unifilar, conexiones, series de paneles, cubierta o suelo a escala, pared de equipos y batería (módulos o celdas LiFePO4 16S). Se generan de los mismos números que ves en pantalla.

@@ -1,13 +1,11 @@
 name: Release
 
-# Al subir una etiqueta vX.Y.Z (o publicar una release) se compilan el .exe portable (Windows, en un ZIP) y el
+# Al publicar una release se compilan el .exe portable (Windows, en un ZIP) y el
 # AppImage (Linux) y se adjuntan a la release de GitHub.
-# Pushing a vX.Y.Z tag (or publishing a release) builds the Windows portable .exe (zipped) and the Linux AppImage
+# Publishing a release builds the Windows portable .exe (zipped) and the Linux AppImage
 # and attaches them to the GitHub release.
 
 on:
-  push:
-    tags: ['v*']
   release:
     types: [published]
   workflow_dispatch:
@@ -15,8 +13,6 @@ on:
 permissions:
   contents: write
 
-# Subir la etiqueta y publicar la release disparan dos ejecuciones: se encolan, no chocan.
-# Pushing the tag and publishing the release both fire; queue them instead of racing.
 concurrency:
   group: release-${{ github.event.release.tag_name || github.ref_name }}
   cancel-in-progress: false
@@ -64,4 +60,3 @@ jobs:
           files: |
             dist-desktop/*.zip
             dist-desktop/*.AppImage
-          generate_release_notes: true
