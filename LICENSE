@@ -1,21 +1,39 @@
-MIT License
+Copyright (c) 2026 Dabelu. Todos los derechos reservados.
 
-Copyright (c) 2026 Dabelu
+Este proyecto es público para que se pueda consultar. Se permite descargar la
+aplicación y usarla gratis para uso personal.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Sin permiso previo y por escrito del autor no se permite copiar, modificar,
+redistribuir, publicar ni vender el código o cualquier otra parte del proyecto, ni
+crear obras derivadas.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Esto no limita lo que permite la ley ni lo que las condiciones de GitHub permiten
+a sus usuarios con los repositorios públicos. Las copias obtenidas con la licencia
+MIT anterior conservan esa licencia.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+El material de terceros mantiene su propia licencia, incluidas las bibliotecas que
+usa el proyecto y los componentes de los programas de escritorio, como Electron.
+
+EL PROYECTO SE OFRECE «TAL CUAL», SIN GARANTÍAS DE NINGÚN TIPO. EL AUTOR NO
+RESPONDE DE LOS DAÑOS QUE PUEDAN DERIVARSE DE SU USO.
+
+---
+
+Copyright (c) 2026 Dabelu. All rights reserved.
+
+This project is public so that it can be consulted. You may download the
+application and use it free of charge for personal use.
+
+Without the author's prior written permission you may not copy, modify,
+redistribute, publish or sell the code or any other part of the project, or create
+derivative works.
+
+This does not limit what the law allows, or what GitHub's terms allow its users to
+do with public repositories. Copies obtained under the previous MIT License keep
+that license.
+
+Third-party material keeps its own license, including the libraries this project
+uses and the components bundled in the desktop programs, such as Electron.
+
+THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE AUTHOR IS NOT
+LIABLE FOR ANY DAMAGES ARISING FROM ITS USE.

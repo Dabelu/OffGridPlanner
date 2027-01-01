@@ -33,7 +33,7 @@
     "typecheck": "tsc --noEmit"
   },
   "private": true,
-  "license": "MIT",
+  "license": "UNLICENSED",
   "description": "Off-grid solar installation planner: loads, sun, battery, panels, wiring, drawings",
   "repository": {
     "type": "git",

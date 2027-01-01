@@ -85,4 +85,8 @@ cd desktop && npm install && npm run dist   # .exe portable y AppImage en dist-d
 
 Cálculo en `src/calc/`, planos en `src/draw/`, textos en `src/i18n/` (`es.ts` define las claves), pantallas en `src/ui/`.
 
-MIT
+## Licencia / License
+
+© 2026 Dabelu. [Todos los derechos reservados](LICENSE). Puedes descargar la app y usarla gratis para uso personal.
+
+© 2026 Dabelu. [All rights reserved](LICENSE). You may download the app and use it for free for personal use.
