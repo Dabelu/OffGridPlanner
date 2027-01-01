@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Off-grid solar installation planner / Planificador de instalaciones solares aisladas",
   "author": "Dabelu",
-  "license": "MIT",
+  "license": "UNLICENSED",
   "main": "main.js",
   "scripts": {
     "web": "node scripts/build-web.mjs",
